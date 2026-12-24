@@ -6,7 +6,7 @@
   "description": "Generate Mermaid diagrams as inline chat images through supported DSH tools.",
   "engines": {
     "node": ">=22.19",
-    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+    "dsh": "*"
   },
   "exports": {
     ".": "./index.js",
@@ -34,9 +34,9 @@
     "puppeteer": "24.43.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.1.0",
-    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1 <0.3.0-0",
-    "@deepseek-ai/schemastery": "~3.19.0"
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "~4.1.0",
